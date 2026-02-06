@@ -1,0 +1,5 @@
+node_modules/
+.env
+articafts/
+frontend/node_modules/
+cache
